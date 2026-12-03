@@ -6,7 +6,7 @@
 import LicenseList
 import SwiftUI
 
-/// 設定画面から開く、利用している OSS のライセンス一覧
+/// 設定画面から開く、このアプリの著作権表示と、利用している OSS のライセンス一覧
 struct LicenseView: View {
     var body: some View {
         ZStack {
@@ -14,6 +14,20 @@ struct LicenseView: View {
                 .ignoresSafeArea()
 
             List {
+                // このアプリ自身の権利を先に書き、ほかの人が作った OSS のライセンスと分ける
+                Section {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(verbatim: AppCopyright.noticeWithRightsReserved)
+                            .accessibilityIdentifier("licenses_copyright")
+
+                        Text("The contents of this app may not be copied or redistributed without permission.")
+                            .font(.footnote)
+                            .foregroundStyle(.secondary)
+                    }
+                } header: {
+                    Text("Copyright")
+                }
+
                 Section {
                     ForEach(Library.libraries, id: \.name) { library in
                         NavigationLink {

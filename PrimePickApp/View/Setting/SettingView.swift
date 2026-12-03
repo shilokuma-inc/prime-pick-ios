@@ -179,6 +179,12 @@ private extension SettingView {
             }
         } header: {
             Text("App Info")
+        } footer: {
+            // 著作権表示は、ライセンスを開かなくても見える場所にも出す
+            Text(verbatim: AppCopyright.notice)
+                .frame(maxWidth: .infinity, alignment: .center)
+                .padding(.top, 8)
+                .accessibilityIdentifier("settings_copyright")
         }
     }
 }
