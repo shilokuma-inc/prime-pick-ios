@@ -39,6 +39,7 @@
 		95F85BAA652B07425C1A3294 /* LicenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D6AC1A46353BC6E8ADCDD6C /* LicenseView.swift */; };
 		B513D613BACFE920CCD79666 /* AppVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DB3345B71E99C1E6FD54E8F /* AppVersion.swift */; };
 		AEAB5778862F81E9158BAB4C /* AppName.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21EE881D06B8C8B5F8D8D3B7 /* AppName.swift */; };
+		A7C0F1E2D3B4958677AC0C01 /* AppCopyright.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C0F1E2D3B4958677AC0C02 /* AppCopyright.swift */; };
 		E301EFBC806FAFD6A09E49B4 /* DailyChallengeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09E49B4E6A0B372138AAF28 /* DailyChallengeStore.swift */; };
 		CECA78B77589CE8D115EDA1D /* DailyChallengeRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 115EDA1D3D182B12FFA8D68E /* DailyChallengeRecord.swift */; };
 		0E2623A1589F58BCF0706E89 /* AnswerFeedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DC127C55EF579E3557CC6E8 /* AnswerFeedback.swift */; };
@@ -226,6 +227,7 @@
 		2D6AC1A46353BC6E8ADCDD6C /* LicenseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicenseView.swift; sourceTree = "<group>"; };
 		4DB3345B71E99C1E6FD54E8F /* AppVersion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppVersion.swift; sourceTree = "<group>"; };
 		21EE881D06B8C8B5F8D8D3B7 /* AppName.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppName.swift; sourceTree = "<group>"; };
+		A7C0F1E2D3B4958677AC0C02 /* AppCopyright.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCopyright.swift; sourceTree = "<group>"; };
 		A09E49B4E6A0B372138AAF28 /* DailyChallengeStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DailyChallengeStore.swift; sourceTree = "<group>"; };
 		115EDA1D3D182B12FFA8D68E /* DailyChallengeRecord.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DailyChallengeRecord.swift; sourceTree = "<group>"; };
 		0C76017D6EBB8FED91D5B447 /* AnswerExplanationView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AnswerExplanationView.swift; sourceTree = "<group>"; };
@@ -591,6 +593,7 @@
 				ADB7720F52BBF1F60ACB6688 /* DailyChallengeCardState.swift */,
 				4DB3345B71E99C1E6FD54E8F /* AppVersion.swift */,
 				21EE881D06B8C8B5F8D8D3B7 /* AppName.swift */,
+				A7C0F1E2D3B4958677AC0C02 /* AppCopyright.swift */,
 				A09E49B4E6A0B372138AAF28 /* DailyChallengeStore.swift */,
 				115EDA1D3D182B12FFA8D68E /* DailyChallengeRecord.swift */,
 				3EC5CD22C7A2079467B43E12 /* GameMode.swift */,
@@ -895,6 +898,7 @@
 				95F85BAA652B07425C1A3294 /* LicenseView.swift in Sources */,
 				B513D613BACFE920CCD79666 /* AppVersion.swift in Sources */,
 				AEAB5778862F81E9158BAB4C /* AppName.swift in Sources */,
+				A7C0F1E2D3B4958677AC0C01 /* AppCopyright.swift in Sources */,
 				E301EFBC806FAFD6A09E49B4 /* DailyChallengeStore.swift in Sources */,
 				CECA78B77589CE8D115EDA1D /* DailyChallengeRecord.swift in Sources */,
 				4F42C7A42BF76E7700F92FBB /* QuizNumberView.swift in Sources */,
