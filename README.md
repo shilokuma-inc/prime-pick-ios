@@ -26,3 +26,12 @@
 
 - [広告のリリース前に人間がする作業](docs/ads-release-checklist.md)（本番 ID の差し替え箇所・AdMob / App Store Connect の作業・実機確認）
 - [広告まわりのプライバシーの文案](docs/ads-privacy-drafts.md)（プライバシーポリシーの追記案・「App のプライバシー」の回答案）
+
+## License
+
+© 2024 Takumi Muraishi. All rights reserved. 詳しくは [LICENSE](LICENSE) を見てください。
+
+- リポジトリは CI のために public にしていますが、オープンソースではありません。ソースコード・絵・App Store の掲載情報の複製、改変、再配布、ストアへの提出は、書面での許可がない限りできません
+- このアプリの名前、アイコン、キャラクターを、ほかのアプリに使うこともできません
+- フォントや音、Swift package など第三者の素材は、それぞれのライセンスのままです
+- 2026 年 12 月 3 日にこの表示を入れる前の版は MIT License でした。その許諾は当時の版だけのもので、以降の版には及びません
