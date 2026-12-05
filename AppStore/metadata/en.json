@@ -23,7 +23,7 @@
     "iq"
   ],
   "whatsNew": {
-    "version": "1.5.0",
-    "text": "• New “Play Again” button on the results screen: start the next round with the same settings right away.\n• Time Attack results now show how far you are from your personal best, your rank in your records, and the change from your last play.\n• See your score trend for each time limit as a graph on the Records screen.\n• With Time Attack selected, each difficulty button shows your personal best.\n• The app now remembers your last mode and number of questions.\n• Turn sound effects and vibration off separately in Settings.\n• Fixed an issue where “NEW RECORD!” sometimes didn't appear after beating your personal best in Time Attack."
+    "version": "1.6.0",
+    "text": "Added a copyright notice to the Settings screen. How you play hasn't changed."
   }
 }
